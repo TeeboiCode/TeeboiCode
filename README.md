@@ -1,46 +1,76 @@
 # 💫 Hi 👋, I'm Taiwo Oluwaleye
 
-### A passionate Full Stack Developer || Freelancer || Tech Enthusiast
+### A Full Stack Developer, Mobile Developer & Graphic Designer  
+I build clean, functional, and user-friendly digital products.
 
-📧 **Email Me 👉** ✉️ teegraphics001@gmail.com
-For Collaboration / Projects or Anything Else 😊
+📧 **Email Me 👉** ✉️ teegraphics001@gmail.com  
+For collaboration, freelance projects, or opportunities 😊
 
 ---
 
 ## 🔭 Current Work
 - Full Stack Web Applications  
 - Admin Dashboards  
-- CRM Systems  
+- Restaurant Websites  
+- Mobile Applications  
+- UI/UX & Branding Design  
+
+---
 
 ## 🌱 Currently Learning
 - Advanced Backend Architecture  
-- API Design  
+- API Design & Integration  
 - System Scaling  
+- Improving performance and optimization  
+
+---
 
 ## 👯 Looking to Collaborate On
-- Full Stack projects (React, Vue.js, Node.js, PHP, REST APIs)
+- Full Stack projects (Vue.js, React, Node.js, PHP, REST APIs)  
+- Real-world applications and product-based systems  
+- UI/UX-focused web and mobile projects  
+
+---
+
+## 💼 Projects Experience
+- Rebuilt a static HTML restaurant website into a Vue.js application using component-based architecture  
+- Developed admin dashboards and web applications with responsive design  
+- Worked on frontend and full stack systems focused on usability and structure  
+- Built and designed interfaces that balance functionality and visual clarity  
+
+---
 
 ## 🤔 Looking for Help With
-- Building scalable systems  
-- Improving performance  
+- Building scalable and production-ready systems  
+- Improving backend architecture  
+- Optimizing application performance  
+
+---
 
 ## 💬 Ask Me About
+- Vue.js  
 - React  
-- Vue  
+- JavaScript  
 - PHP  
 - Full Stack Development  
-- UI/UX  
-- GitHub  
-- Freelancing  
+- UI/UX Design  
+- Git & GitHub  
+- Freelancing and working with clients  
+
+---
 
 ## 📫 Contact Me
-- oluwaleyetaiwo8225@gmail.com  
+- ✉️ Email: teegraphics001@gmail.com  
+
+---
 
 ## 😄 Pronouns
 - He/Him  
 
+---
+
 ## ⚡ Fun Fact
-I build complete products from idea to deployment 🚀
+I enjoy turning ideas into real working products from concept to deployment 🚀
 
+---
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
