@@ -2,7 +2,7 @@
 
 ### A passionate Full Stack Developer || Freelancer || Tech Enthusiast
 
-📧 **Email Me 👉** ✉️ oluwaleyetaiwo8225@gmail.com  
+📧 **Email Me 👉** ✉️ teegraphics001@gmail.com
 For Collaboration / Projects or Anything Else 😊
 
 ---
