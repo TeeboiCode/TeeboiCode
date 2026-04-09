@@ -33,10 +33,10 @@ For collaboration, freelance projects, or opportunities 😊
 ---
 
 ## 💼 Projects Experience
-- Rebuilt a static HTML restaurant website into a Vue.js application using component-based architecture  
 - Developed admin dashboards and web applications with responsive design  
 - Worked on frontend and full stack systems focused on usability and structure  
 - Built and designed interfaces that balance functionality and visual clarity  
+- Rebuilt a static HTML restaurant website into a Vue.js application using component-based architecture 
 
 ---
 
