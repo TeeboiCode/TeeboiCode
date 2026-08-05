@@ -4,6 +4,8 @@
 I build clean, functional, and user-friendly digital products.
 
 📧 **Email Me 👉** ✉️ teegraphics001@gmail.com  
+🔗 **LinkedIn 👉** https://www.linkedin.com/in/oluwaleye-taiwo-s001/
+
 For collaboration, freelance projects, or opportunities 😊
 
 ---
@@ -36,7 +38,7 @@ For collaboration, freelance projects, or opportunities 😊
 - Developed admin dashboards and web applications with responsive design  
 - Worked on frontend and full stack systems focused on usability and structure  
 - Built and designed interfaces that balance functionality and visual clarity  
-- Rebuilt a static HTML restaurant website into a Vue.js application using component-based architecture 
+- Rebuilt a static HTML restaurant website into a Vue.js application using component-based architecture  
 
 ---
 
@@ -61,6 +63,7 @@ For collaboration, freelance projects, or opportunities 😊
 
 ## 📫 Contact Me
 - ✉️ Email: teegraphics001@gmail.com  
+- 💼 LinkedIn: https://www.linkedin.com/in/oluwaleye-taiwo-s001/
 
 ---
 
@@ -71,6 +74,3 @@ For collaboration, freelance projects, or opportunities 😊
 
 ## ⚡ Fun Fact
 I enjoy turning ideas into real working products from concept to deployment 🚀
-
----
-
